@@ -1,0 +1,3 @@
+dspy-ai
+PyYAML
+python-dotenv

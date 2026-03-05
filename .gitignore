@@ -1,0 +1,4 @@
+.env
+__pycache__
+output/
+syncro_intent.log

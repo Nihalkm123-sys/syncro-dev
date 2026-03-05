@@ -1,0 +1,26 @@
+--- Starting Syncro Intent Test ---
+Start Time: 2026-03-05 14:17:20.914736
+-----------------------------------
+
+Model: gemini/gemini-2.5-flash
+Predictor Type: Predict
+Configured Intent: DiskCleanupIntent
+Logging: Enabled
+DSPy configured successfully.
+
+--- Loading and Processing CSV ---
+
+[1/1] Processing Ticket ID: 73594078
+Query: Remote- printer issues
+❌ No intent detected.
+Reasoning: The user's query "Remote-printer issues" is clearly about printer problems and does not mention anything related to storage, disk space, or the recycling bin.
+
+Results successfully exported to C:\Projects\Syncro - App\syncro-intent-test\output/result.csv
+
+================================================================================
+INDEX  | TICKET ID    | MESSAGE                                  | MATCH  | CONF  | REASON                                  
+--------------------------------------------------------------------------------
+1      | 73594078     | Remote- printer issues                   | NO     | 1.00  | The user's query "Remote-printer issues" is clearly about printer problems and does not mention anything related to storage, disk space, or the recycling bin.
+================================================================================
+
+End Time: 2026-03-05 14:17:24.074335

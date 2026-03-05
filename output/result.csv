@@ -1,0 +1,2 @@
+ticket_id,initial_message,created_at,match,confidence,reason
+73594078,Remote- printer issues,2023-10-06T11:25:05.649Z,0,1.0,"The user's query ""Remote-printer issues"" is clearly about printer problems and does not mention anything related to storage, disk space, or the recycling bin."

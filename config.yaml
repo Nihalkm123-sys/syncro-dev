@@ -1,0 +1,56 @@
+# model_name: "ollama/gemma3:1b"
+model_name: "gemini/gemini-2.5-flash"
+# Options: Predict, ChainOfThought
+predictor_type: "Predict"
+
+# Logging & Data Configuration
+enable_logging: true
+log_file: "syncro_intent.log"
+input_csv: "../new-app/queries.csv"
+output_csv: "output/result.csv"
+
+# Tell the app which signature to execute right now
+# options: PrintSpoolerIntent, DiskCleanupIntent
+active_intent: "DiskCleanupIntent" 
+
+# Define all possible intent signatures here
+signatures:
+  PrintSpoolerIntent:
+    docstring: |
+      Detects printer spooler, printer queue, or service-level connectivity issues.
+      
+      Use the following as indicative context for a 'True' match:
+      - Service Management: spoolsv.exe, services.msc, restart/stop/start spooler.
+      - Queue Management: clear/flush queue, jobs stuck, printing stuck, documents not sending.
+      - System Errors: 0x00000057, 0x00000002, Error 1068, Error 1053, service not running.
+    inputs:
+      - name: "question"
+        desc: "User query or issue description"
+    outputs:
+      - name: "match"
+        type: "bool"
+        desc: "Whether the issue aligns with this intent"
+      - name: "confidence"
+        type: "float"
+        desc: "Confidence score between 0.0 and 1.0"
+      - name: "reason"
+        type: "str"
+        desc: "Reasoning for the classification"
+
+  DiskCleanupIntent:
+    docstring: |
+      Detects requests related to running out of storage, cleaning up disk space, 
+      or emptying the recycling bin.
+    inputs:
+      - name: "question"
+        desc: "User query or issue description"
+    outputs:
+      - name: "match"
+        type: "bool"
+        desc: "Whether the issue aligns with this intent"
+      - name: "confidence"
+        type: "float"
+        desc: "Confidence score between 0.0 and 1.0"
+      - name: "reason"
+        type: "str"
+        desc: "Reasoning for the classification"
