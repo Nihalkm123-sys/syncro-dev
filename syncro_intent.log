@@ -1,26 +1,334 @@
 --- Starting Syncro Intent Test ---
-Start Time: 2026-03-05 14:17:20.914736
+Start Time: 2026-03-12 15:54:54.680471
 -----------------------------------
 
 Model: gemini/gemini-2.5-flash
 Predictor Type: Predict
-Configured Intent: DiskCleanupIntent
+Configured Intent: PrintSpoolerIntent
 Logging: Enabled
 DSPy configured successfully.
 
 --- Loading and Processing CSV ---
 
-[1/1] Processing Ticket ID: 73594078
-Query: Remote- printer issues
+[1/50] Processing Ticket ID: 87852548
+Query: Connect printer
 ❌ No intent detected.
-Reasoning: The user's query "Remote-printer issues" is clearly about printer problems and does not mention anything related to storage, disk space, or the recycling bin.
+Reasoning: The request "Connect printer" falls under printer setup, installation, or adding/connecting a printer, which are explicitly excluded from this intent. This intent is for troubleshooting existing printing issues, not initial setup.
+
+[2/50] Processing Ticket ID: 6997202
+Query: Setup new printer
+❌ No intent detected.
+Reasoning: The user's request "Setup new printer" falls under printer setup/installation/configuration, which is explicitly excluded from this intent. This intent is specifically for troubleshooting existing printer issues or print spooler problems, not for initial setup.
+
+[3/50] Processing Ticket ID: 13906200
+Query: HP LaserJet printer - P3015 PC6 - Carton Gluer 1
+❌ No intent detected.
+Reasoning: The input "HP LaserJet printer - P3015 PC6 - Carton Gluer 1" only identifies a printer. It does not describe any troubleshooting issue, print spooler problem, or print queue issue. Without a problem statement, it cannot be classified as troubleshooting.
+
+[4/50] Processing Ticket ID: 46231885
+Query: REMOTE: Help with printer
+❌ No intent detected.
+Reasoning: The request "Help with printer" is a general statement that implies there is an issue or problem requiring assistance. This aligns with the intent's positive examples like "printer issues" and "cannot print," which fall under printer troubleshooting. It does not specify setup, installation, or configuration, which would lead to a False match. The ambiguity leans towards an existing problem rather than a new setup task.
+
+[5/50] Processing Ticket ID: 41851704
+Query: Purchase
+❌ No intent detected.
+Reasoning: The term "Purchase" does not indicate any printer troubleshooting, print spooler, or print queue issues. It is unrelated to the defined intent.
+
+[6/50] Processing Ticket ID: 14194399
+Query: Add printer to Dr Matt Laptop
+❌ No intent detected.
+Reasoning: The request "Add printer to Dr Matt Laptop" explicitly indicates a printer setup or installation task, which falls under the criteria for a 'False' match as per the instructions (printer setup, installation, adding/connecting a printer). This is not a troubleshooting or print queue issue.
+
+[7/50] Processing Ticket ID: 14066913
+Query: Add to printer - Sartell Office
+❌ No intent detected.
+Reasoning: The request "Add to printer" falls under printer setup/installation or adding/connecting a printer, which is explicitly excluded from this intent. This intent is specifically for troubleshooting existing printing issues or print spooler problems.
+
+[8/50] Processing Ticket ID: 13905644
+Query: Jodie printer
+❌ No intent detected.
+Reasoning: The query "Jodie printer" is too vague to definitively classify as printer troubleshooting. It does not explicitly mention any issues like not printing, jobs stuck, or communication problems. It could equally refer to setup, installation, or simply identifying a printer. Without an explicit indication of a problem, it does not align with the criteria for "True".
+
+[9/50] Processing Ticket ID: 14100039
+Query: Will not communicate with printer
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The phrase "Will not communicate with printer" directly matches the intent's example of "printer not communicating," which is a core indicator of printer troubleshooting rather than setup.
+
+[10/50] Processing Ticket ID: 92221588
+Query: I need the office printer added to my computer. It
+❌ No intent detected.
+Reasoning: The user explicitly states "I need the office printer added to my computer." This falls under printer setup, installation, or adding/connecting a printer, which should result in a `False` match according to the guidelines.
+
+[11/50] Processing Ticket ID: 41851821
+Query: I cannot select my printer anymore to print from.
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 0.95
+Reasoning: The user states "I cannot select my printer anymore to print from," which indicates an issue with the printer's ability to perform its function (printing) or its availability for use. This directly aligns with "cannot print" and "printer issues" troubleshooting. It does not suggest setup, installation, or configuration.
+
+[12/50] Processing Ticket ID: 14224088
+Query: Needs new printer set up
+❌ No intent detected.
+Reasoning: The request "Needs new printer set up" explicitly falls under the exclusion criteria for this intent, which states "False for printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration." This is not a troubleshooting or print spooler issue.
+
+[13/50] Processing Ticket ID: 13952539
+Query: Needs help setting up a printer with her Mac at her house
+❌ No intent detected.
+Reasoning: The request explicitly states "setting up a printer," which falls under the "False" category for printer setup, installation, adding/connecting a printer, or new printer configuration, rather than troubleshooting.
+
+[14/50] Processing Ticket ID: 14326452
+Query: Rebecca cannot print to the mds printer
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The phrase "cannot print" directly indicates a printing issue, which is a core example of printer troubleshooting as per the intent definition.
+
+[15/50] Processing Ticket ID: 14126947
+Query: printer down load
+❌ No intent detected.
+Reasoning: The phrase "printer down load" directly indicates a driver or download task related to a printer, which is explicitly listed as an exclusion for this intent. This is not a troubleshooting issue but rather an installation/setup task.
+
+[16/50] Processing Ticket ID: 14146354
+Query: printer setup at home office for Matt.
+❌ No intent detected.
+Reasoning: The question explicitly states "printer setup", which is listed as a reason to return False in the prompt's instructions. This is not a troubleshooting or print spooler issue.
+
+[17/50] Processing Ticket ID: 14212077
+Query: Can't install printer on Hoyt's computer
+❌ No intent detected.
+Reasoning: The query "Can't install printer" explicitly falls under printer setup and installation, which is a condition for a `False` match according to the instructions. The intent is for troubleshooting existing printer issues, not initial setup or installation problems.
+
+[18/50] Processing Ticket ID: 14022577
+Query: Setup new printer. Do all requested.
+❌ No intent detected.
+Reasoning: The request explicitly states "Setup new printer," which falls under the criteria for False: "printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration." It does not indicate a troubleshooting issue.
+
+[19/50] Processing Ticket ID: 14045645
+Query: Setup Epson w2750 printer-remote
+❌ No intent detected.
+Reasoning: The user explicitly states "Setup Epson w2750 printer", which falls under printer setup and configuration, one of the criteria for a False match.
+
+[20/50] Processing Ticket ID: 84812003
+Query: Onsite: Set up new printer
+❌ No intent detected.
+Reasoning: The request is for "Set up new printer", which falls under printer setup, installation, or new printer configuration, all of which should result in a `False` match according to the intent definition.
+
+[21/50] Processing Ticket ID: 13952104
+Query: Megan needs help setting up printer
+❌ No intent detected.
+Reasoning: The request explicitly states "setting up printer", which is listed as a condition for a `False` match, distinguishing it from troubleshooting or print queue issues.
+
+[22/50] Processing Ticket ID: 13903337
+Query: Perf - Processor Queue Length:10689 - PLCLIENT 343 System-Processor Queue Length-
+❌ No intent detected.
+Reasoning: The question mentions "Perf - Processor Queue Length" which indicates a general system performance issue related to the CPU, not printer troubleshooting, print spooler, or print queue problems. There are no keywords related to printing in the query.
+
+[23/50] Processing Ticket ID: 14265137
+Query: 201503260011 - Assist Allen Rhodes with SharpDesk printer installation
+❌ No intent detected.
+Reasoning: The request explicitly states "printer installation", which falls under the category of "False for printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration" as per the defined intent.
+
+[24/50] Processing Ticket ID: 14001761
+Query: tablet printer and phone repair
+❌ No intent detected.
+Reasoning: The question mentions "printer repair". While "printer" is a keyword, the term "repair" can be ambiguous. The intent specifies that troubleshooting functional printing issues (like jobs stuck, cannot print, spooler problems) should be classified as True, but "hardware errors" should be classified as False. Without further context, "repair" could imply fixing hardware, which falls under "hardware errors". The mention of "phone repair" further suggests a general hardware repair context rather than specific print spooler or print queue troubleshooting. Therefore, it does not clearly align with the 'True' conditions and leans towards 'False' due to the possibility of hardware repair.
+
+[25/50] Processing Ticket ID: 14171204
+Query: Mike White printer change out with Scott at Sharp
+❌ No intent detected.
+Reasoning: The request "Mike White printer change out with Scott at Sharp" indicates a printer replacement or setup, which is explicitly excluded from the troubleshooting intent. It does not mention any existing printing problems, jobs stuck, or spooler issues.
+
+[26/50] Processing Ticket ID: 13943835
+Query: Perf - Processor Queue Length:10689 - PLCLIENT 343 System-Processor Queue Length-
+❌ No intent detected.
+Reasoning: The question mentions "Perf - Processor Queue Length" which indicates a general system performance issue related to the CPU, not printer troubleshooting, print spooler, or print queue problems. There are no keywords related to printing in the query.
+
+[27/50] Processing Ticket ID: 13953767
+Query: Perf - Processor Queue Length:10689 - PLCLIENT 343 System-Processor Queue Length-
+❌ No intent detected.
+Reasoning: The question mentions "Perf - Processor Queue Length" which indicates a general system performance issue related to the CPU, not printer troubleshooting, print spooler, or print queue problems. There are no keywords related to printing in the query.
+
+[28/50] Processing Ticket ID: 13998952
+Query: Silver Health Check / connect printer - arriving between 15:30-17:00
+❌ No intent detected.
+Reasoning: The request explicitly mentions "connect printer," which falls under printer setup, installation, or adding/connecting a printer, all of which are criteria for a `False` match. It does not indicate any existing printer issues, troubleshooting, or print spooler problems.
+
+[29/50] Processing Ticket ID: 37134930
+Query: Help with printer problems
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The query "Help with printer problems" directly indicates general printer troubleshooting, which is the primary focus of this intent. It aligns with "printer issues" mentioned in the matching criteria.
+
+[30/50] Processing Ticket ID: 14060497
+Query: Cannot print to his xerox printer.
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The phrase "Cannot print to his xerox printer" directly indicates a printing issue, which aligns with the intent of printer troubleshooting and 'cannot print' issues.
+
+[31/50] Processing Ticket ID: 13967496
+Query: Northlakes printer set up
+❌ No intent detected.
+Reasoning: The query "Northlakes printer set up" explicitly mentions "printer set up," which is listed in the exclusion criteria for this intent ("False for printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration.").
+
+[32/50] Processing Ticket ID: 14202074
+Query: Donika printer problem driver unavailable
+❌ No intent detected.
+Reasoning: The issue "driver unavailable" falls under the exclusion criteria "driver/download tasks", which is explicitly stated to be classified as False for this intent.
+
+[33/50] Processing Ticket ID: 92350111
+Query: Dispatch label printer
+❌ No intent detected.
+Reasoning: The request "Dispatch label printer" is ambiguous. It could mean to send out a new printer for setup/installation or to send someone to fix an existing one. However, without explicit mention of a problem (e.g., "label printer not working," "label printer needs repair"), it leans more towards a request for a new printer or replacement, which falls under printer setup, installation, or new printer configuration, rather than troubleshooting an existing issue. Therefore, it does not align with the intent of printer troubleshooting.
+
+[34/50] Processing Ticket ID: 64470843
+Query: needs help with hooking up printer having issues
+❌ No intent detected.
+Reasoning: The user explicitly states "hooking up printer", which falls under printer setup, installation, or connecting a new printer, for which the intent should be False. The phrase "having issues" refers to problems encountered during this setup process, not troubleshooting an already configured printer.
+
+[35/50] Processing Ticket ID: 92213449
+Query: DairyChem - Kelly Dyer workstation printer issue
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The phrase "workstation printer issue" directly indicates a printer troubleshooting problem, aligning with keywords such as "printer issues" and "cannot print".
+
+[36/50] Processing Ticket ID: 60110716
+Query: Networking and printer issues
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 0.9
+Reasoning: The phrase "printer issues" directly indicates troubleshooting, which aligns with the intent's focus on printer troubleshooting. While "Networking" is also mentioned, the presence of "printer issues" is sufficient to classify it under this intent.
+
+[37/50] Processing Ticket ID: 9341009
+Query: Remote Call Joe 405-590-2135: printer issues
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The phrase "printer issues" directly indicates printer troubleshooting, which is explicitly listed as a condition for a 'True' match in the intent definition.
+
+[38/50] Processing Ticket ID: 14211123
+Query: misc issues at office with network and printers
+❌ No intent detected.
+Reasoning: The phrase "misc issues... with printers" indicates that there are problems with existing printers, which falls under the general category of "printer issues" and implies a need for troubleshooting. It does not suggest setup, installation, or configuration, which are explicitly excluded. The vagueness of "misc issues" prevents a higher confidence, but the presence of "printers" and "issues" points towards troubleshooting rather than initial setup.
+
+[39/50] Processing Ticket ID: 7536732
+Query: Remote- Cant get computer to connect to printer
+2026/03/12 15:56:20 WARNING dspy.clients.lm: LM response was truncated due to exceeding max_tokens=1000. You can inspect the latest LM interactions with `dspy.inspect_history()`. To avoid truncation, consider passing a larger max_tokens when setting up dspy.LM. You may also consider increasing the temperature (currently None)  if the reason for truncation is repetition.
+❌ No intent detected.
+Reasoning: The query "Cant get computer to connect to printer" directly aligns
+
+[40/50] Processing Ticket ID: 14055959
+Query: Acer Laptop
+❌ No intent detected.
+Reasoning: The input "Acer Laptop" provides no information related to printer troubleshooting, print spooler issues, or any printing problems. It simply states a type of computer. Therefore, it does not align with the defined intent.
+
+[41/50] Processing Ticket ID: 14170734
+Query: printer help
+❌ No intent detected.
+Reasoning: The request "printer help" is a general term that aligns with "printer issues" or troubleshooting an existing printer problem, which are examples given for a True match. While it could technically encompass setup, the more common interpretation of "help" in this context points towards resolving a problem rather than initial setup, which is explicitly listed as a False match. If it were setup, it would likely be phrased as "printer setup help" or "help installing printer".
+
+[42/50] Processing Ticket ID: 77190854
+Query: Onsite: Upgrade to Sonoma and fix printer issues
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The request explicitly states "fix printer issues", which directly aligns with the intent's criteria for printer troubleshooting.
+
+[43/50] Processing Ticket ID: 14297936
+Query: sf/REMOTE w/Craig 480-575-0991- Wireless hp printer goes off-line frequently
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The question "Wireless hp printer goes off-line frequently" describes an existing printer experiencing an intermittent issue, which directly falls under printer troubleshooting. It is not related to setup, installation, or configuration of a new printer.
+
+[44/50] Processing Ticket ID: 14212379
+Query: FW: compuers connect to printer
+❌ No intent detected.
+Reasoning: The request "computers connect to printer" suggests a task related to setting up, adding, or configuring printer connections, which falls under printer setup/installation rather than troubleshooting printing issues or print spooler problems.
+
+[45/50] Processing Ticket ID: 5371091
+Query: Onsite- printer issues
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The question "Onsite- printer issues" directly contains the phrase "printer issues", which is a primary keyword for identifying printer troubleshooting or print spooler/queue problems.
+
+[46/50] Processing Ticket ID: 14027437
+Query: sf/ONSITE w/Mary Kay-GATE CODE: #6666
+❌ No intent detected.
+Reasoning: The question "sf/ONSITE w/Mary Kay-GATE CODE: #6666" describes an on-site visit with a gate code. It contains no keywords or phrases related to printer troubleshooting, print spooler, print queue issues, or any printing problems. It does not align with the defined intent.
+
+[47/50] Processing Ticket ID: 14093053
+Query: printer
+❌ No intent detected.
+Reasoning: The term "printer" is too general. While it relates to the broader topic, it doesn't specifically indicate a troubleshooting or print spooler/queue issue as required by the intent. It could also refer to printer setup, installation, or other non-troubleshooting tasks which are explicitly excluded.
+
+[48/50] Processing Ticket ID: 13727434
+Query: REMOTE - printer syncing issues (can't print from app called citrix)
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The user explicitly states "printer syncing issues" and "can't print," which directly points to a problem with the printer's functionality and the ability to print, fitting the description of printer troubleshooting.
+
+[49/50] Processing Ticket ID: 85077959
+Query: help with internet issues
+❌ No intent detected.
+Reasoning: The user explicitly states "internet issues," which is unrelated to printer troubleshooting, print spooler, or print queue problems.
+
+[50/50] Processing Ticket ID: 16384438
+Query: printer issues
+✅ Intent detected: PrintSpoolerIntent
+Confidence: 1.0
+Reasoning: The phrase "printer issues" directly matches an example provided for the True classification, indicating printer troubleshooting. It does not suggest printer setup, installation, or configuration.
 
 Results successfully exported to C:\Projects\Syncro - App\syncro-intent-test\output/result.csv
 
 ================================================================================
 INDEX  | TICKET ID    | MESSAGE                                  | MATCH  | CONF  | REASON                                  
 --------------------------------------------------------------------------------
-1      | 73594078     | Remote- printer issues                   | NO     | 1.00  | The user's query "Remote-printer issues" is clearly about printer problems and does not mention anything related to storage, disk space, or the recycling bin.
+1      | 87852548     | Connect printer                          | NO     | 1.00  | The request "Connect printer" falls under printer setup, installation, or adding/connecting a printer, which are explicitly excluded from this intent. This intent is for troubleshooting existing printing issues, not initial setup.
+2      | 6997202      | Setup new printer                        | NO     | 1.00  | The user's request "Setup new printer" falls under printer setup/installation/configuration, which is explicitly excluded from this intent. This intent is specifically for troubleshooting existing printer issues or print spooler problems, not for initial setup.
+3      | 13906200     | HP LaserJet printer - P3015 PC6 - Car... | NO     | 0.90  | The input "HP LaserJet printer - P3015 PC6 - Carton Gluer 1" only identifies a printer. It does not describe any troubleshooting issue, print spooler problem, or print queue issue. Without a problem statement, it cannot be classified as troubleshooting.
+4      | 46231885     | REMOTE: Help with printer                | NO     | 0.70  | The request "Help with printer" is a general statement that implies there is an issue or problem requiring assistance. This aligns with the intent's positive examples like "printer issues" and "cannot print," which fall under printer troubleshooting. It does not specify setup, installation, or configuration, which would lead to a False match. The ambiguity leans towards an existing problem rather than a new setup task.
+5      | 41851704     | Purchase                                 | NO     | 1.00  | The term "Purchase" does not indicate any printer troubleshooting, print spooler, or print queue issues. It is unrelated to the defined intent.
+6      | 14194399     | Add printer to Dr Matt Laptop            | NO     | 1.00  | The request "Add printer to Dr Matt Laptop" explicitly indicates a printer setup or installation task, which falls under the criteria for a 'False' match as per the instructions (printer setup, installation, adding/connecting a printer). This is not a troubleshooting or print queue issue.
+7      | 14066913     | Add to printer - Sartell Office          | NO     | 1.00  | The request "Add to printer" falls under printer setup/installation or adding/connecting a printer, which is explicitly excluded from this intent. This intent is specifically for troubleshooting existing printing issues or print spooler problems.
+8      | 13905644     | Jodie printer                            | NO     | 0.40  | The query "Jodie printer" is too vague to definitively classify as printer troubleshooting. It does not explicitly mention any issues like not printing, jobs stuck, or communication problems. It could equally refer to setup, installation, or simply identifying a printer. Without an explicit indication of a problem, it does not align with the criteria for "True".
+9      | 14100039     | Will not communicate with printer        | YES    | 1.00  | The phrase "Will not communicate with printer" directly matches the intent's example of "printer not communicating," which is a core indicator of printer troubleshooting rather than setup.
+10     | 92221588     | I need the office printer added to my... | NO     | 1.00  | The user explicitly states "I need the office printer added to my computer." This falls under printer setup, installation, or adding/connecting a printer, which should result in a `False` match according to the guidelines.
+11     | 41851821     | I cannot select my printer anymore to... | YES    | 0.95  | The user states "I cannot select my printer anymore to print from," which indicates an issue with the printer's ability to perform its function (printing) or its availability for use. This directly aligns with "cannot print" and "printer issues" troubleshooting. It does not suggest setup, installation, or configuration.
+12     | 14224088     | Needs new printer set up                 | NO     | 1.00  | The request "Needs new printer set up" explicitly falls under the exclusion criteria for this intent, which states "False for printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration." This is not a troubleshooting or print spooler issue.
+13     | 13952539     | Needs help setting up a printer with ... | NO     | 1.00  | The request explicitly states "setting up a printer," which falls under the "False" category for printer setup, installation, adding/connecting a printer, or new printer configuration, rather than troubleshooting.
+14     | 14326452     | Rebecca cannot print to the mds print... | YES    | 1.00  | The phrase "cannot print" directly indicates a printing issue, which is a core example of printer troubleshooting as per the intent definition.
+15     | 14126947     | printer down load                        | NO     | 0.95  | The phrase "printer down load" directly indicates a driver or download task related to a printer, which is explicitly listed as an exclusion for this intent. This is not a troubleshooting issue but rather an installation/setup task.
+16     | 14146354     | printer setup at home office for Matt... | NO     | 0.95  | The question explicitly states "printer setup", which is listed as a reason to return False in the prompt's instructions. This is not a troubleshooting or print spooler issue.
+17     | 14212077     | Can't install printer on Hoyt's compu... | NO     | 1.00  | The query "Can't install printer" explicitly falls under printer setup and installation, which is a condition for a `False` match according to the instructions. The intent is for troubleshooting existing printer issues, not initial setup or installation problems.
+18     | 14022577     | Setup new printer. Do all requested.     | NO     | 1.00  | The request explicitly states "Setup new printer," which falls under the criteria for False: "printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration." It does not indicate a troubleshooting issue.
+19     | 14045645     | Setup Epson w2750 printer-remote         | NO     | 1.00  | The user explicitly states "Setup Epson w2750 printer", which falls under printer setup and configuration, one of the criteria for a False match.
+20     | 84812003     | Onsite: Set up new printer               | NO     | 1.00  | The request is for "Set up new printer", which falls under printer setup, installation, or new printer configuration, all of which should result in a `False` match according to the intent definition.
+21     | 13952104     | Megan needs help setting up printer      | NO     | 1.00  | The request explicitly states "setting up printer", which is listed as a condition for a `False` match, distinguishing it from troubleshooting or print queue issues.
+22     | 13903337     | Perf - Processor Queue Length:10689 -... | NO     | 1.00  | The question mentions "Perf - Processor Queue Length" which indicates a general system performance issue related to the CPU, not printer troubleshooting, print spooler, or print queue problems. There are no keywords related to printing in the query.
+23     | 14265137     | 201503260011 - Assist Allen Rhodes wi... | NO     | 1.00  | The request explicitly states "printer installation", which falls under the category of "False for printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration" as per the defined intent.
+24     | 14001761     | tablet printer and phone repair          | NO     | 0.60  | The question mentions "printer repair". While "printer" is a keyword, the term "repair" can be ambiguous. The intent specifies that troubleshooting functional printing issues (like jobs stuck, cannot print, spooler problems) should be classified as True, but "hardware errors" should be classified as False. Without further context, "repair" could imply fixing hardware, which falls under "hardware errors". The mention of "phone repair" further suggests a general hardware repair context rather than specific print spooler or print queue troubleshooting. Therefore, it does not clearly align with the 'True' conditions and leans towards 'False' due to the possibility of hardware repair.
+25     | 14171204     | Mike White printer change out with Sc... | NO     | 0.95  | The request "Mike White printer change out with Scott at Sharp" indicates a printer replacement or setup, which is explicitly excluded from the troubleshooting intent. It does not mention any existing printing problems, jobs stuck, or spooler issues.
+26     | 13943835     | Perf - Processor Queue Length:10689 -... | NO     | 1.00  | The question mentions "Perf - Processor Queue Length" which indicates a general system performance issue related to the CPU, not printer troubleshooting, print spooler, or print queue problems. There are no keywords related to printing in the query.
+27     | 13953767     | Perf - Processor Queue Length:10689 -... | NO     | 1.00  | The question mentions "Perf - Processor Queue Length" which indicates a general system performance issue related to the CPU, not printer troubleshooting, print spooler, or print queue problems. There are no keywords related to printing in the query.
+28     | 13998952     | Silver Health Check / connect printer... | NO     | 1.00  | The request explicitly mentions "connect printer," which falls under printer setup, installation, or adding/connecting a printer, all of which are criteria for a `False` match. It does not indicate any existing printer issues, troubleshooting, or print spooler problems.
+29     | 37134930     | Help with printer problems               | YES    | 1.00  | The query "Help with printer problems" directly indicates general printer troubleshooting, which is the primary focus of this intent. It aligns with "printer issues" mentioned in the matching criteria.
+30     | 14060497     | Cannot print to his xerox printer.       | YES    | 1.00  | The phrase "Cannot print to his xerox printer" directly indicates a printing issue, which aligns with the intent of printer troubleshooting and 'cannot print' issues.
+31     | 13967496     | Northlakes printer set up                | NO     | 1.00  | The query "Northlakes printer set up" explicitly mentions "printer set up," which is listed in the exclusion criteria for this intent ("False for printer setup, installation, adding/connecting a printer, driver/download tasks, hardware errors, or new printer configuration.").
+32     | 14202074     | Donika printer problem driver unavail... | NO     | 1.00  | The issue "driver unavailable" falls under the exclusion criteria "driver/download tasks", which is explicitly stated to be classified as False for this intent.
+33     | 92350111     | Dispatch label printer                   | NO     | 0.60  | The request "Dispatch label printer" is ambiguous. It could mean to send out a new printer for setup/installation or to send someone to fix an existing one. However, without explicit mention of a problem (e.g., "label printer not working," "label printer needs repair"), it leans more towards a request for a new printer or replacement, which falls under printer setup, installation, or new printer configuration, rather than troubleshooting an existing issue. Therefore, it does not align with the intent of printer troubleshooting.
+34     | 64470843     | needs help with hooking up printer ha... | NO     | 0.95  | The user explicitly states "hooking up printer", which falls under printer setup, installation, or connecting a new printer, for which the intent should be False. The phrase "having issues" refers to problems encountered during this setup process, not troubleshooting an already configured printer.
+35     | 92213449     | DairyChem - Kelly Dyer workstation pr... | YES    | 1.00  | The phrase "workstation printer issue" directly indicates a printer troubleshooting problem, aligning with keywords such as "printer issues" and "cannot print".
+36     | 60110716     | Networking and printer issues            | YES    | 0.90  | The phrase "printer issues" directly indicates troubleshooting, which aligns with the intent's focus on printer troubleshooting. While "Networking" is also mentioned, the presence of "printer issues" is sufficient to classify it under this intent.
+37     | 9341009      | Remote Call Joe 405-590-2135: printer... | YES    | 1.00  | The phrase "printer issues" directly indicates printer troubleshooting, which is explicitly listed as a condition for a 'True' match in the intent definition.
+38     | 14211123     | misc issues at office with network an... | NO     | 0.70  | The phrase "misc issues... with printers" indicates that there are problems with existing printers, which falls under the general category of "printer issues" and implies a need for troubleshooting. It does not suggest setup, installation, or configuration, which are explicitly excluded. The vagueness of "misc issues" prevents a higher confidence, but the presence of "printers" and "issues" points towards troubleshooting rather than initial setup.
+39     | 7536732      | Remote- Cant get computer to connect ... | NO     | 0.80  | The query "Cant get computer to connect to printer" directly aligns
+40     | 14055959     | Acer Laptop                              | NO     | 1.00  | The input "Acer Laptop" provides no information related to printer troubleshooting, print spooler issues, or any printing problems. It simply states a type of computer. Therefore, it does not align with the defined intent.
+41     | 14170734     | printer help                             | NO     | 0.80  | The request "printer help" is a general term that aligns with "printer issues" or troubleshooting an existing printer problem, which are examples given for a True match. While it could technically encompass setup, the more common interpretation of "help" in this context points towards resolving a problem rather than initial setup, which is explicitly listed as a False match. If it were setup, it would likely be phrased as "printer setup help" or "help installing printer".
+42     | 77190854     | Onsite: Upgrade to Sonoma and fix pri... | YES    | 1.00  | The request explicitly states "fix printer issues", which directly aligns with the intent's criteria for printer troubleshooting.
+43     | 14297936     | sf/REMOTE w/Craig 480-575-0991- Wirel... | YES    | 1.00  | The question "Wireless hp printer goes off-line frequently" describes an existing printer experiencing an intermittent issue, which directly falls under printer troubleshooting. It is not related to setup, installation, or configuration of a new printer.
+44     | 14212379     | FW: compuers connect to printer          | NO     | 0.90  | The request "computers connect to printer" suggests a task related to setting up, adding, or configuring printer connections, which falls under printer setup/installation rather than troubleshooting printing issues or print spooler problems.
+45     | 5371091      | Onsite- printer issues                   | YES    | 1.00  | The question "Onsite- printer issues" directly contains the phrase "printer issues", which is a primary keyword for identifying printer troubleshooting or print spooler/queue problems.
+46     | 14027437     | sf/ONSITE w/Mary Kay-GATE CODE: #6666    | NO     | 1.00  | The question "sf/ONSITE w/Mary Kay-GATE CODE: #6666" describes an on-site visit with a gate code. It contains no keywords or phrases related to printer troubleshooting, print spooler, print queue issues, or any printing problems. It does not align with the defined intent.
+47     | 14093053     | printer                                  | NO     | 0.70  | The term "printer" is too general. While it relates to the broader topic, it doesn't specifically indicate a troubleshooting or print spooler/queue issue as required by the intent. It could also refer to printer setup, installation, or other non-troubleshooting tasks which are explicitly excluded.
+48     | 13727434     | REMOTE - printer syncing issues (can'... | YES    | 1.00  | The user explicitly states "printer syncing issues" and "can't print," which directly points to a problem with the printer's functionality and the ability to print, fitting the description of printer troubleshooting.
+49     | 85077959     | help with internet issues                | NO     | 1.00  | The user explicitly states "internet issues," which is unrelated to printer troubleshooting, print spooler, or print queue problems.
+50     | 16384438     | printer issues                           | YES    | 1.00  | The phrase "printer issues" directly matches an example provided for the True classification, indicating printer troubleshooting. It does not suggest printer setup, installation, or configuration.
 ================================================================================
 
-End Time: 2026-03-05 14:17:24.074335
+End Time: 2026-03-12 15:56:44.382902

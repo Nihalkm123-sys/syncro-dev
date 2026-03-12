@@ -6,23 +6,26 @@ predictor_type: "Predict"
 # Logging & Data Configuration
 enable_logging: true
 log_file: "syncro_intent.log"
-input_csv: "../new-app/queries.csv"
+input_csv: "./queries.csv"
 output_csv: "output/result.csv"
 
 # Tell the app which signature to execute right now
 # options: PrintSpoolerIntent, DiskCleanupIntent
-active_intent: "DiskCleanupIntent" 
+active_intent: "PrintSpoolerIntent" 
 
 # Define all possible intent signatures here
 signatures:
   PrintSpoolerIntent:
     docstring: |
-      Detects printer spooler, printer queue, or service-level connectivity issues.
-      
-      Use the following as indicative context for a 'True' match:
-      - Service Management: spoolsv.exe, services.msc, restart/stop/start spooler.
-      - Queue Management: clear/flush queue, jobs stuck, printing stuck, documents not sending.
-      - System Errors: 0x00000057, 0x00000002, Error 1068, Error 1053, service not running.
+      True if the ticket indicates printer troubleshooting
+      or Print Spooler / print queue issues, such as
+      printer issues, cannot print, printer not communicating
+      jobs stuck, printing stuck, restart spooler,
+      spoolsv.exe, or print queue problems.
+
+      False for printer setup, installation, adding/connecting
+      a printer, driver/download tasks, hardware errors,
+      or new printer configuration.
     inputs:
       - name: "question"
         desc: "User query or issue description"
